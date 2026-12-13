@@ -6,10 +6,8 @@
   "scripts": {
     "dev": "vite",
     "generate:sitemap": "node scripts/generate-sitemap.mjs",
-    "prebuild": "npm run generate:sitemap",
-    "build": "tsc -b && vite build && npm run prerender",
-    "prebuild:local": "npm run generate:sitemap",
-    "build:local": "vite build && npm run prerender",
+    "build": "tsc -b && vite build && npm run prerender && npm run generate:sitemap",
+    "build:local": "vite build && npm run prerender && npm run generate:sitemap",
     "prerender": "vite build --ssr src/entry-server.tsx --outDir dist-ssr && node scripts/prerender.mjs",
     "lint": "eslint .",
     "preview": "vite preview",
