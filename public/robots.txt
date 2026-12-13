@@ -7,4 +7,4 @@ Allow: /
 User-agent: OAI-SearchBot
 Allow: /
 
-Sitemap: https://naikmediaads.com/sitemap.xml
+Sitemap: https://www.naikmediaads.com/sitemap.xml
